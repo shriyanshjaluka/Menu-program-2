@@ -1,6 +1,5 @@
-# Menu-program-2
-# Happy diwali 
-
+# happy diwali 
+# menu program 2
     import time
 	import os
 	os.system('cls')
@@ -159,4 +158,173 @@
 	    print ("|    programe list    |")
 	    print ("-----------------------")
 	    print ("|1.basic programe     |")
-	    print ("|2.condition
+	    print ("|2.condition programe |")
+	    print ("|3.looping programe   |")
+	    print ("|4.list programe      |")
+	    print ("|5.exit               |")
+	    print ("-----------------------")
+	    print ()
+	 
+	    n = int (input ("enter your choice : "))
+	    if (n==1):
+	        print ("-------------------------")
+	        print ("|   basic programe      |")
+	        print ("-------------------------")
+	        print ("|1.swap                 |")
+	        print ("|2.simple interest      |")
+	        print ("|3.discount in sale     |")
+	        print ("|4.temp programe(f to c)|")
+	        print ("|5.exit                 |")
+	        print ("-------------------------")
+	        print ()
+	        x = int (input("enter your choice : "))
+	        if (x==1):
+	            a = int(input("enter ist number "))
+	            b = int(input("enter 2nd number "))
+	            print (swap(a,b))
+	 
+	        if (x==2):
+	            p = int(input("enter princple amount "))
+	            r = int(input("enter rate of interest "))
+	            t = int(input("enter time period "))
+	            print (s_i(p,r,t))
+	 
+	        if (x==3):
+	            cp = int (input ("enter cost price "))
+	            d = int (input("enter discount % :"))
+	            print (dist_sale(d,cp))
+	 
+	        if (x==4):
+	            f = int (input("enter tempreture in fahrenheit "))
+	            print (temp(f))
+	       
+	        if(x>5):
+	            print ("please enter a valid index")
+	            print ()
+	 
+	        if (x==5):
+	            print ("thank you")
+	            print ()
+	       
+	 
+	    if (n==2):
+	        print ("------------------------")
+	        print ("| condition programe   |")
+	        print ("------------------------")
+	        print ("|1.odd even            |")
+	        print ("|2.biggest in 3 number |")
+	        print ("|3.leap year           |")
+	        print ("|4.exit                |")
+	        print ("------------------------")
+	        print ()
+	        x = int (input("enter your choice : "))
+	        if (x==1):
+	            a = int(input("enter your number "))    
+	            print (odd_even(a))
+	 
+	        if (x==2):
+	            p = int(input("enter your 1st number "))
+	            r = int(input("enter your 2nd number "))
+	            t = int(input("enter your 3rd number "))
+	            print (goat(p,r,t))
+	 
+	        if (x==3):
+	            d = int (input("enter your year :"))
+	            print (leap_year(d))
+	 
+	        if(x>4):
+	            print ("please enter a valid index")
+	            print ()
+	 
+	        if (x==4):
+	            print ("thank you")
+	            print ()
+	 
+	    if (n==3):
+	        print ("-----------------------")
+	        print ("|  looping programe   |")
+	        print ("-----------------------")
+	        print ("|1.fibonacci          |")
+	        print ("|2.armstrong          |")
+	        print ("|3.prime number       |")
+	        print ("|4.perfect            |")
+	        print ("|5.palindrome         |")
+	        print ("|6.exit               |")
+	        print ("-----------------------")
+	        print ()
+	        x = int (input("enter your choice : "))
+	        if (x==1):
+	            m = int(input("enter number of terms of the series : "))
+	           
+	            print (fibonacci(m))
+	 
+	        if (x==2):
+	            p = int(input("enter your number : "))
+	           
+	            print (armstrong(p))
+	 
+	        if (x==3):
+	            p = int(input("enter your number : "))
+	           
+	            print (prime(p))
+	 
+	        if (x==4):
+	            p = int(input("enter your number : "))
+	           
+	            print (perfect(p))
+	       
+	        if (x==5):
+	             p = int(input("enter your number : "))
+	           
+	             print (palindrome(p))
+	       
+	        if(x>6):
+	            print ("please enter a valid index")
+	            print ()
+	 
+	        if (x==6):
+	            print ("thank you")
+	            print ()
+	       
+	   
+	    if (n==4):
+	        print ("-----------------------")
+	        print ("|    list programe    |")
+	        print ("-----------------------")
+	        print ("|1.biggest element    |")
+	        print ("|2.sum of elements    |")
+	        print ("|3.factorai of each   |")
+	        print ("| list element        |")
+	        print ("|4.exit               |")
+	        print ("-----------------------")
+	        print ()
+	        x = int (input("enter your choice : "))
+	        if (x==1):
+	            print (goatlist())
+	 
+	        if (x==2):
+	            print (sum_of_list())
+	        if (x==3):
+	            print (fac_of_ele_of_list())
+	 
+	        if(x>4):
+	            print ("please enter a valid index")
+	            print ()
+	 
+	        if (x==4):
+	            print ("thank you")
+	            print ()
+	 
+	 
+	    if(n>5):
+	        print ("please enter a valid index")
+	        print ()
+	 
+	    time.sleep(4)
+	    os.system("cls")
+	 
+	if (n==5):
+	    print ("thank you")
+	    print ()
+	    time.sleep(2)
+	    os.system("cls")
